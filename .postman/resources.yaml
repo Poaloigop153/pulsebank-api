@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 9092a040-9d12-4287-8c6e-90157997c216
+
+localResources:
+  collections:
+    - ../deliverables/PulseBank.postman_collection.json
