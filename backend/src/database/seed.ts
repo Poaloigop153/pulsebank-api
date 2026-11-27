@@ -209,6 +209,8 @@ async function seed() {
   // Accounts were "opened" 90 days ago (so the new-account fraud rule does not fire on them)
   await dataSource.query('UPDATE accounts SET created_at = ?, updated_at = ?', [daysAgo(90), daysAgo(90)]);
   await dataSource.query('UPDATE users SET created_at = ?, updated_at = ?', [daysAgo(95), daysAgo(95)]);
+  await dataSource.query('UPDATE fraud_alerts SET created_at = ?', [daysAgo(1)]);
+  await dataSource.query('UPDATE loans SET created_at = ?, updated_at = ?', [daysAgo(3), daysAgo(3)]);
 
   logger.log('Seed complete. Demo logins (development only):');
   console.table([
