@@ -56,7 +56,7 @@ CREATE TABLE `accounts` (
 
 LOCK TABLES `accounts` WRITE;
 /*!40000 ALTER TABLE `accounts` DISABLE KEYS */;
-INSERT INTO `accounts` (`id`, `account_number`, `nickname`, `type`, `balance`, `currency`, `status`, `status_reason`, `user_id`, `created_at`, `updated_at`) VALUES (1,'100100000001','Main Savings','SAVINGS',125000.00,'PHP','ACTIVE',NULL,3,'2026-08-29 13:12:41.869000','2026-08-29 13:12:41.869000'),(2,'100100000002','Bills','CHECKING',15000.00,'PHP','ACTIVE',NULL,3,'2026-08-29 13:12:41.869000','2026-08-29 13:12:41.869000'),(3,'100100000003',NULL,'SAVINGS',80000.00,'PHP','ACTIVE',NULL,4,'2026-08-29 13:12:41.869000','2026-08-29 13:12:41.869000');
+INSERT INTO `accounts` (`id`, `account_number`, `nickname`, `type`, `balance`, `currency`, `status`, `status_reason`, `user_id`, `created_at`, `updated_at`) VALUES (1,'100100000001','Main Savings','SAVINGS',125000.00,'PHP','ACTIVE',NULL,3,'2026-08-29 13:26:22.766000','2026-08-29 13:26:22.766000'),(2,'100100000002','Bills','CHECKING',15000.00,'PHP','ACTIVE',NULL,3,'2026-08-29 13:26:22.766000','2026-08-29 13:26:22.766000'),(3,'100100000003',NULL,'SAVINGS',80000.00,'PHP','ACTIVE',NULL,4,'2026-08-29 13:26:22.766000','2026-08-29 13:26:22.766000');
 /*!40000 ALTER TABLE `accounts` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -95,7 +95,7 @@ CREATE TABLE `fraud_alerts` (
 
 LOCK TABLES `fraud_alerts` WRITE;
 /*!40000 ALTER TABLE `fraud_alerts` DISABLE KEYS */;
-INSERT INTO `fraud_alerts` (`id`, `transaction_id`, `rule_code`, `risk_score`, `reason`, `status`, `reviewed_by_id`, `review_note`, `reviewed_at`, `created_at`) VALUES (1,5,'LARGE_AMOUNT',60,'Amount 55000.00 is at or above the PHP 50,000 threshold','OPEN',NULL,NULL,NULL,'2026-11-27 13:12:41.862667');
+INSERT INTO `fraud_alerts` (`id`, `transaction_id`, `rule_code`, `risk_score`, `reason`, `status`, `reviewed_by_id`, `review_note`, `reviewed_at`, `created_at`) VALUES (1,5,'LARGE_AMOUNT',60,'Amount 55000.00 is at or above the PHP 50,000 threshold','OPEN',NULL,NULL,NULL,'2026-11-26 13:26:22.768000');
 /*!40000 ALTER TABLE `fraud_alerts` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -143,7 +143,7 @@ CREATE TABLE `loans` (
 
 LOCK TABLES `loans` WRITE;
 /*!40000 ALTER TABLE `loans` DISABLE KEYS */;
-INSERT INTO `loans` (`id`, `user_id`, `disbursement_account_id`, `principal`, `interest_rate`, `term_months`, `monthly_amortization`, `purpose`, `status`, `reviewed_by_id`, `decision_note`, `reviewed_at`, `disbursement_transaction_id`, `disbursed_at`, `created_at`, `updated_at`) VALUES (1,3,1,100000.00,10.00,24,4614.49,'Home renovation','PENDING',NULL,NULL,NULL,NULL,NULL,'2026-11-27 13:12:41.867444','2026-11-27 13:12:41.867444');
+INSERT INTO `loans` (`id`, `user_id`, `disbursement_account_id`, `principal`, `interest_rate`, `term_months`, `monthly_amortization`, `purpose`, `status`, `reviewed_by_id`, `decision_note`, `reviewed_at`, `disbursement_transaction_id`, `disbursed_at`, `created_at`, `updated_at`) VALUES (1,3,1,100000.00,10.00,24,4614.49,'Home renovation','PENDING',NULL,NULL,NULL,NULL,NULL,'2026-11-24 13:26:22.769000','2026-11-24 13:26:22.769000');
 /*!40000 ALTER TABLE `loans` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -185,7 +185,7 @@ CREATE TABLE `transactions` (
 
 LOCK TABLES `transactions` WRITE;
 /*!40000 ALTER TABLE `transactions` DISABLE KEYS */;
-INSERT INTO `transactions` (`id`, `reference_no`, `type`, `amount`, `status`, `description`, `remarks`, `source_account_id`, `destination_account_id`, `initiated_by_id`, `created_at`, `updated_at`) VALUES (1,'TXN-SEED-0001','DEPOSIT',127500.00,'COMPLETED','Initial deposit',NULL,NULL,1,2,'2026-09-28 13:12:41.832000','2026-09-28 13:12:41.832000'),(2,'TXN-SEED-0002','DEPOSIT',15000.00,'COMPLETED','Initial deposit',NULL,NULL,2,2,'2026-09-28 13:12:41.832000','2026-09-28 13:12:41.832000'),(3,'TXN-SEED-0003','DEPOSIT',77500.00,'COMPLETED','Initial deposit',NULL,NULL,3,2,'2026-09-29 13:12:41.832000','2026-09-29 13:12:41.832000'),(4,'TXN-SEED-0004','TRANSFER',2500.00,'COMPLETED','Dinner share',NULL,1,3,3,'2026-10-28 13:12:41.832000','2026-10-28 13:12:41.832000'),(5,'TXN-SEED-0005','TRANSFER',55000.00,'ON_HOLD','Payment for motorcycle','On hold pending fraud review',3,1,4,'2026-11-26 13:12:41.832000','2026-11-26 13:12:41.832000');
+INSERT INTO `transactions` (`id`, `reference_no`, `type`, `amount`, `status`, `description`, `remarks`, `source_account_id`, `destination_account_id`, `initiated_by_id`, `created_at`, `updated_at`) VALUES (1,'TXN-SEED-0001','DEPOSIT',127500.00,'COMPLETED','Initial deposit',NULL,NULL,1,2,'2026-09-28 13:26:22.726000','2026-09-28 13:26:22.726000'),(2,'TXN-SEED-0002','DEPOSIT',15000.00,'COMPLETED','Initial deposit',NULL,NULL,2,2,'2026-09-28 13:26:22.726000','2026-09-28 13:26:22.726000'),(3,'TXN-SEED-0003','DEPOSIT',77500.00,'COMPLETED','Initial deposit',NULL,NULL,3,2,'2026-09-29 13:26:22.726000','2026-09-29 13:26:22.726000'),(4,'TXN-SEED-0004','TRANSFER',2500.00,'COMPLETED','Dinner share',NULL,1,3,3,'2026-10-28 13:26:22.726000','2026-10-28 13:26:22.726000'),(5,'TXN-SEED-0005','TRANSFER',55000.00,'ON_HOLD','Payment for motorcycle','On hold pending fraud review',3,1,4,'2026-11-26 13:26:22.726000','2026-11-26 13:26:22.726000');
 /*!40000 ALTER TABLE `transactions` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -217,7 +217,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` (`id`, `full_name`, `email`, `password_hash`, `phone`, `role`, `is_active`, `created_at`, `updated_at`) VALUES (1,'System Administrator','admin@pulsebank.test','$2b$10$jUrp7AHCyMqN5t5bWTgbeuOekCKwILY/BZ4QdHjzLEdNfDhsQiJIO',NULL,'ADMIN',1,'2026-08-24 13:12:41.871000','2026-08-24 13:12:41.871000'),(2,'Carlo Mendoza','officer@pulsebank.test','$2b$10$pBI0EyHChlwx0w5hNIareebaI6Yn6s.0bmshFfv4mJo1qIWg5vWHC','09170000001','STAFF',1,'2026-08-24 13:12:41.871000','2026-08-24 13:12:41.871000'),(3,'Juan Dela Cruz','juan.delacruz@pulsebank.test','$2b$10$fuBNq6.I/VEFsZpGf69l1eWgzvzIyPjWETK90uf9dvHx.ziYOZbSK','09171234567','CUSTOMER',1,'2026-08-24 13:12:41.871000','2026-08-24 13:12:41.871000'),(4,'Maria Santos','maria.santos@pulsebank.test','$2b$10$mngHDLkm767WnFndde5ULOUNV/Hl30CXbnfaZcL8ASW6LYRG8LJpe','09181234567','CUSTOMER',1,'2026-08-24 13:12:41.871000','2026-08-24 13:12:41.871000');
+INSERT INTO `users` (`id`, `full_name`, `email`, `password_hash`, `phone`, `role`, `is_active`, `created_at`, `updated_at`) VALUES (1,'System Administrator','admin@pulsebank.test','$2b$10$SxK2E96dKVZudjJMjLvMZON5FQV9PtVHpMWSB/r2usLTt.dM2REoq',NULL,'ADMIN',1,'2026-08-24 13:26:22.767000','2026-08-24 13:26:22.767000'),(2,'Carlo Mendoza','officer@pulsebank.test','$2b$10$FzMVFyqRE2haqvcJQqOo7.Wt0/bZphA0b4e6BhYLl2SSmjvv1/vtW','09170000001','STAFF',1,'2026-08-24 13:26:22.767000','2026-08-24 13:26:22.767000'),(3,'Juan Dela Cruz','juan.delacruz@pulsebank.test','$2b$10$NXfUClUoBoV3TsCsXYeTD.Ox.vzibbA8nCGvAKxnk2eCCut/sz47K','09171234567','CUSTOMER',1,'2026-08-24 13:26:22.767000','2026-08-24 13:26:22.767000'),(4,'Maria Santos','maria.santos@pulsebank.test','$2b$10$RVXBdNWY2SvxxoNdk7Att.RBuzfh0AOLXQchow.tusQpef4n5/0AG','09181234567','CUSTOMER',1,'2026-08-24 13:26:22.767000','2026-08-24 13:26:22.767000');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -234,4 +234,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-27 13:12:42
+-- Dump completed on 2026-11-27 13:26:22

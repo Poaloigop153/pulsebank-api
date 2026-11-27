@@ -64,6 +64,10 @@
     {
       "key": "loan2Id",
       "value": ""
+    },
+    {
+      "key": "demoLoanId",
+      "value": ""
     }
   ],
   "item": [
@@ -123,7 +127,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"name\": \"PulseBank API\",\n  \"status\": \"ok\",\n  \"timestamp\": \"2026-11-27T05:11:54.353Z\"\n}"
+              "body": "{\n  \"name\": \"PulseBank API\",\n  \"status\": \"ok\",\n  \"timestamp\": \"2026-11-27T05:25:14.082Z\"\n}"
             }
           ]
         }
@@ -588,7 +592,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 401,\n  \"error\": \"Unauthorized\",\n  \"message\": \"Invalid email or password\",\n  \"path\": \"/api/auth/login\",\n  \"timestamp\": \"2026-11-27T05:11:55.142Z\"\n}"
+              "body": "{\n  \"statusCode\": 401,\n  \"error\": \"Unauthorized\",\n  \"message\": \"Invalid email or password\",\n  \"path\": \"/api/auth/login\",\n  \"timestamp\": \"2026-11-27T05:25:14.845Z\"\n}"
             }
           ]
         },
@@ -671,7 +675,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"fullName\": \"Ana Reyes\",\n  \"email\": \"ana.reyes.1795756315205@pulsebank.test\",\n  \"password\": \"Customer@1234\",\n  \"phone\": \"09191234567\"\n}",
+                  "raw": "{\n  \"fullName\": \"Ana Reyes\",\n  \"email\": \"ana.reyes.1795757114896@pulsebank.test\",\n  \"password\": \"Customer@1234\",\n  \"phone\": \"09191234567\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -688,7 +692,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 5,\n  \"fullName\": \"Ana Reyes\",\n  \"email\": \"ana.reyes.1795756315205@pulsebank.test\",\n  \"phone\": \"09191234567\",\n  \"role\": \"CUSTOMER\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-11-27T05:11:55.305Z\",\n  \"updatedAt\": \"2026-11-27T05:11:55.305Z\"\n}"
+              "body": "{\n  \"id\": 5,\n  \"fullName\": \"Ana Reyes\",\n  \"email\": \"ana.reyes.1795757114896@pulsebank.test\",\n  \"phone\": \"09191234567\",\n  \"role\": \"CUSTOMER\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-11-27T05:25:14.993Z\",\n  \"updatedAt\": \"2026-11-27T05:25:14.993Z\"\n}"
             }
           ]
         },
@@ -779,7 +783,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 400,\n  \"error\": \"Bad Request\",\n  \"message\": [\n    \"property isAdmin should not exist\",\n    \"fullName should not be empty\",\n    \"email must be an email\",\n    \"password must be 8-64 characters and contain an uppercase letter, a lowercase letter, a number and a special character\"\n  ],\n  \"path\": \"/api/auth/register\",\n  \"timestamp\": \"2026-11-27T05:11:55.407Z\"\n}"
+              "body": "{\n  \"statusCode\": 400,\n  \"error\": \"Bad Request\",\n  \"message\": [\n    \"property isAdmin should not exist\",\n    \"fullName should not be empty\",\n    \"email must be an email\",\n    \"password must be 8-64 characters and contain an uppercase letter, a lowercase letter, a number and a special character\"\n  ],\n  \"path\": \"/api/auth/register\",\n  \"timestamp\": \"2026-11-27T05:25:15.084Z\"\n}"
             }
           ]
         },
@@ -852,7 +856,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"ana.reyes.1795756315205@pulsebank.test\",\n  \"password\": \"Customer@1234\"\n}",
+                  "raw": "{\n  \"email\": \"ana.reyes.1795757114896@pulsebank.test\",\n  \"password\": \"Customer@1234\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -869,7 +873,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n  \"tokenType\": \"Bearer\",\n  \"expiresIn\": \"1h\",\n  \"user\": {\n    \"id\": 5,\n    \"fullName\": \"Ana Reyes\",\n    \"email\": \"ana.reyes.1795756315205@pulsebank.test\",\n    \"role\": \"CUSTOMER\"\n  }\n}"
+              "body": "{\n  \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n  \"tokenType\": \"Bearer\",\n  \"expiresIn\": \"1h\",\n  \"user\": {\n    \"id\": 5,\n    \"fullName\": \"Ana Reyes\",\n    \"email\": \"ana.reyes.1795757114896@pulsebank.test\",\n    \"role\": \"CUSTOMER\"\n  }\n}"
             }
           ]
         },
@@ -938,7 +942,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 3,\n  \"fullName\": \"Juan Dela Cruz\",\n  \"email\": \"juan.delacruz@pulsebank.test\",\n  \"phone\": \"09171234567\",\n  \"role\": \"CUSTOMER\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-08-24T05:11:51.364Z\",\n  \"updatedAt\": \"2026-08-24T05:11:51.364Z\"\n}"
+              "body": "{\n  \"id\": 3,\n  \"fullName\": \"Juan Dela Cruz\",\n  \"email\": \"juan.delacruz@pulsebank.test\",\n  \"phone\": \"09171234567\",\n  \"role\": \"CUSTOMER\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-08-24T05:25:09.517Z\",\n  \"updatedAt\": \"2026-08-24T05:25:09.517Z\"\n}"
             }
           ]
         },
@@ -1097,7 +1101,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 401,\n  \"error\": \"Unauthorized\",\n  \"message\": \"Missing or invalid access token\",\n  \"path\": \"/api/auth/profile\",\n  \"timestamp\": \"2026-11-27T05:11:55.971Z\"\n}"
+              "body": "{\n  \"statusCode\": 401,\n  \"error\": \"Unauthorized\",\n  \"message\": \"Missing or invalid access token\",\n  \"path\": \"/api/auth/profile\",\n  \"timestamp\": \"2026-11-27T05:25:15.651Z\"\n}"
             }
           ]
         },
@@ -1165,7 +1169,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 401,\n  \"error\": \"Unauthorized\",\n  \"message\": \"Missing or invalid access token\",\n  \"path\": \"/api/auth/profile\",\n  \"timestamp\": \"2026-11-27T05:11:56.049Z\"\n}"
+              "body": "{\n  \"statusCode\": 401,\n  \"error\": \"Unauthorized\",\n  \"message\": \"Missing or invalid access token\",\n  \"path\": \"/api/auth/profile\",\n  \"timestamp\": \"2026-11-27T05:25:15.745Z\"\n}"
             }
           ]
         }
@@ -1266,7 +1270,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"data\": [\n    {\n      \"id\": 3,\n      \"fullName\": \"Juan Dela Cruz\",\n      \"email\": \"juan.delacruz@pulsebank.test\",\n      \"phone\": \"09171234567\",\n      \"role\": \"CUSTOMER\",\n      \"isActive\": true,\n      \"createdAt\": \"2026-08-24T05:11:51.364Z\",\n      \"updatedAt\": \"2026-08-24T05:11:51.364Z\"\n    },\n    {\n      \"id\": 4,\n      \"fullName\": \"Maria Santos\",\n      \"email\": \"maria.santos@pulsebank.test\",\n      \"phone\": \"09181234567\",\n      \"role\": \"CUSTOMER\",\n      \"isActive\": true,\n      \"createdAt\": \"2026-08-24T05:11:51.364Z\",\n      \"updatedAt\": \"2026-08-24T05:11:51.364Z\"\n    },\n    {\n      \"id\": 5,\n      \"fullName\": \"Ana Reyes\",\n      \"email\": \"ana.reyes.1795756315205@pulsebank.test\",\n      \"phone\": \"09191234567\",\n      \"role\": \"CUSTOMER\",\n      \"isActive\": true,\n      \"createdAt\": \"2026-11-27T05:11:55.305Z\",\n      \"updatedAt\": \"2026-11-27T05:11:55.000Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  }\n}"
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 3,\n      \"fullName\": \"Juan Dela Cruz\",\n      \"email\": \"juan.delacruz@pulsebank.test\",\n      \"phone\": \"09171234567\",\n      \"role\": \"CUSTOMER\",\n      \"isActive\": true,\n      \"createdAt\": \"2026-08-24T05:25:09.517Z\",\n      \"updatedAt\": \"2026-08-24T05:25:09.517Z\"\n    },\n    {\n      \"id\": 4,\n      \"fullName\": \"Maria Santos\",\n      \"email\": \"maria.santos@pulsebank.test\",\n      \"phone\": \"09181234567\",\n      \"role\": \"CUSTOMER\",\n      \"isActive\": true,\n      \"createdAt\": \"2026-08-24T05:25:09.517Z\",\n      \"updatedAt\": \"2026-08-24T05:25:09.517Z\"\n    },\n    {\n      \"id\": 5,\n      \"fullName\": \"Ana Reyes\",\n      \"email\": \"ana.reyes.1795757114896@pulsebank.test\",\n      \"phone\": \"09191234567\",\n      \"role\": \"CUSTOMER\",\n      \"isActive\": true,\n      \"createdAt\": \"2026-11-27T05:25:14.993Z\",\n      \"updatedAt\": \"2026-11-27T05:25:15.000Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  }\n}"
             }
           ]
         },
@@ -1354,7 +1358,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"fullName\": \"Liza Garcia\",\n  \"email\": \"teller.1795756316207@pulsebank.test\",\n  \"password\": \"Teller@1234\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\"\n}",
+                  "raw": "{\n  \"fullName\": \"Liza Garcia\",\n  \"email\": \"teller.1795757115885@pulsebank.test\",\n  \"password\": \"Teller@1234\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -1371,7 +1375,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 6,\n  \"fullName\": \"Liza Garcia\",\n  \"email\": \"teller.1795756316207@pulsebank.test\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-11-27T05:11:56.304Z\",\n  \"updatedAt\": \"2026-11-27T05:11:56.304Z\"\n}"
+              "body": "{\n  \"id\": 6,\n  \"fullName\": \"Liza Garcia\",\n  \"email\": \"teller.1795757115885@pulsebank.test\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-11-27T05:25:15.978Z\",\n  \"updatedAt\": \"2026-11-27T05:25:15.978Z\"\n}"
             }
           ]
         },
@@ -1440,7 +1444,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 6,\n  \"fullName\": \"Liza Garcia\",\n  \"email\": \"teller.1795756316207@pulsebank.test\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-11-27T05:11:56.304Z\",\n  \"updatedAt\": \"2026-11-27T05:11:56.304Z\"\n}"
+              "body": "{\n  \"id\": 6,\n  \"fullName\": \"Liza Garcia\",\n  \"email\": \"teller.1795757115885@pulsebank.test\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\",\n  \"isActive\": true,\n  \"createdAt\": \"2026-11-27T05:25:15.978Z\",\n  \"updatedAt\": \"2026-11-27T05:25:15.978Z\"\n}"
             }
           ]
         },
@@ -1538,7 +1542,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 6,\n  \"fullName\": \"Liza M. Garcia\",\n  \"email\": \"teller.1795756316207@pulsebank.test\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\",\n  \"isActive\": false,\n  \"createdAt\": \"2026-11-27T05:11:56.304Z\",\n  \"updatedAt\": \"2026-11-27T05:11:56.000Z\"\n}"
+              "body": "{\n  \"id\": 6,\n  \"fullName\": \"Liza M. Garcia\",\n  \"email\": \"teller.1795757115885@pulsebank.test\",\n  \"phone\": \"09201234567\",\n  \"role\": \"STAFF\",\n  \"isActive\": false,\n  \"createdAt\": \"2026-11-27T05:25:15.978Z\",\n  \"updatedAt\": \"2026-11-27T05:25:16.000Z\"\n}"
             }
           ]
         },
@@ -1675,7 +1679,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 404,\n  \"error\": \"Not Found\",\n  \"message\": \"User #6 not found\",\n  \"path\": \"/api/users/6\",\n  \"timestamp\": \"2026-11-27T05:11:56.680Z\"\n}"
+              "body": "{\n  \"statusCode\": 404,\n  \"error\": \"Not Found\",\n  \"message\": \"User #6 not found\",\n  \"path\": \"/api/users/6\",\n  \"timestamp\": \"2026-11-27T05:25:16.357Z\"\n}"
             }
           ]
         },
@@ -1743,7 +1747,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"User #3 has 2 account(s) and 1 loan(s). Deactivate the user instead (PATCH isActive=false).\",\n  \"path\": \"/api/users/3\",\n  \"timestamp\": \"2026-11-27T05:11:56.776Z\"\n}"
+              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"User #3 has 2 account(s) and 1 loan(s). Deactivate the user instead (PATCH isActive=false).\",\n  \"path\": \"/api/users/3\",\n  \"timestamp\": \"2026-11-27T05:25:16.453Z\"\n}"
             }
           ]
         },
@@ -1810,7 +1814,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/users\",\n  \"timestamp\": \"2026-11-27T05:11:56.867Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/users\",\n  \"timestamp\": \"2026-11-27T05:25:16.528Z\"\n}"
             }
           ]
         },
@@ -1904,7 +1908,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: ADMIN\",\n  \"path\": \"/api/users\",\n  \"timestamp\": \"2026-11-27T05:11:56.963Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: ADMIN\",\n  \"path\": \"/api/users\",\n  \"timestamp\": \"2026-11-27T05:25:16.622Z\"\n}"
             }
           ]
         }
@@ -2009,7 +2013,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100155594898\",\n  \"nickname\": \"Travel Fund\",\n  \"type\": \"CHECKING\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": null,\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:11:57.063Z\",\n  \"updatedAt\": \"2026-11-27T05:11:57.063Z\"\n}"
+              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100118044984\",\n  \"nickname\": \"Travel Fund\",\n  \"type\": \"CHECKING\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": null,\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:25:16.721Z\",\n  \"updatedAt\": \"2026-11-27T05:25:16.721Z\"\n}"
             }
           ]
         },
@@ -2077,7 +2081,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"data\": [\n    {\n      \"id\": 1,\n      \"accountNumber\": \"100100000001\",\n      \"nickname\": \"Main Savings\",\n      \"type\": \"SAVINGS\",\n      \"balance\": 125000,\n      \"currency\": \"PHP\",\n      \"status\": \"ACTIVE\",\n      \"statusReason\": null,\n      \"userId\": 3,\n      \"owner\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"createdAt\": \"2026-08-29T05:11:51.362Z\",\n      \"updatedAt\": \"2026-08-29T05:11:51.362Z\"\n    },\n    {\n      \"id\": 2,\n      \"accountNumber\": \"100100000002\",\n      \"nickname\": \"Bills\",\n      \"type\": \"CHECKING\",\n      \"balance\": 15000,\n      \"currency\": \"PHP\",\n      \"status\": \"ACTIVE\",\n      \"statusReason\": null,\n      \"userId\": 3,\n      \"owner\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"createdAt\": \"2026-08-29T05:11:51.362Z\",\n      \"updatedAt\": \"2026-08-29T05:11:51.362Z\"\n    },\n    {\n      \"id\": 4,\n      \"accountNumber\": \"100155594898\",\n      \"nickname\": \"Travel Fund\",\n      \"type\": \"CHECKING\",\n      \"balance\": 0,\n      \"currency\": \"PHP\",\n      \"status\": \"ACTIVE\",\n      \"statusReason\": null,\n      \"userId\": 3,\n      \"owner\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"createdAt\": \"2026-11-27T05:11:57.063Z\",\n      \"updatedAt\": \"2026-11-27T05:11:57.063Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  }\n}"
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 1,\n      \"accountNumber\": \"100100000001\",\n      \"nickname\": \"Main Savings\",\n      \"type\": \"SAVINGS\",\n      \"balance\": 125000,\n      \"currency\": \"PHP\",\n      \"status\": \"ACTIVE\",\n      \"statusReason\": null,\n      \"userId\": 3,\n      \"owner\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"createdAt\": \"2026-08-29T05:25:09.516Z\",\n      \"updatedAt\": \"2026-08-29T05:25:09.516Z\"\n    },\n    {\n      \"id\": 2,\n      \"accountNumber\": \"100100000002\",\n      \"nickname\": \"Bills\",\n      \"type\": \"CHECKING\",\n      \"balance\": 15000,\n      \"currency\": \"PHP\",\n      \"status\": \"ACTIVE\",\n      \"statusReason\": null,\n      \"userId\": 3,\n      \"owner\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"createdAt\": \"2026-08-29T05:25:09.516Z\",\n      \"updatedAt\": \"2026-08-29T05:25:09.516Z\"\n    },\n    {\n      \"id\": 4,\n      \"accountNumber\": \"100118044984\",\n      \"nickname\": \"Travel Fund\",\n      \"type\": \"CHECKING\",\n      \"balance\": 0,\n      \"currency\": \"PHP\",\n      \"status\": \"ACTIVE\",\n      \"statusReason\": null,\n      \"userId\": 3,\n      \"owner\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"createdAt\": \"2026-11-27T05:25:16.721Z\",\n      \"updatedAt\": \"2026-11-27T05:25:16.721Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  }\n}"
             }
           ]
         },
@@ -2146,7 +2150,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 1,\n  \"accountNumber\": \"100100000001\",\n  \"nickname\": \"Main Savings\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 125000,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": null,\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-08-29T05:11:51.362Z\",\n  \"updatedAt\": \"2026-08-29T05:11:51.362Z\"\n}"
+              "body": "{\n  \"id\": 1,\n  \"accountNumber\": \"100100000001\",\n  \"nickname\": \"Main Savings\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 125000,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": null,\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-08-29T05:25:09.516Z\",\n  \"updatedAt\": \"2026-08-29T05:25:09.516Z\"\n}"
             }
           ]
         },
@@ -2244,7 +2248,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100155594898\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": null,\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:11:57.063Z\",\n  \"updatedAt\": \"2026-11-27T05:11:57.000Z\"\n}"
+              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100118044984\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": null,\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:25:16.721Z\",\n  \"updatedAt\": \"2026-11-27T05:25:17.000Z\"\n}"
             }
           ]
         },
@@ -2343,7 +2347,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100155594898\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"FROZEN\",\n  \"statusReason\": \"Customer reported lost phone\",\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:11:57.063Z\",\n  \"updatedAt\": \"2026-11-27T05:11:57.000Z\"\n}"
+              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100118044984\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"FROZEN\",\n  \"statusReason\": \"Customer reported lost phone\",\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:25:16.721Z\",\n  \"updatedAt\": \"2026-11-27T05:25:17.000Z\"\n}"
             }
           ]
         },
@@ -2439,7 +2443,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Account 100155594898 is FROZEN\",\n  \"path\": \"/api/transactions/deposit\",\n  \"timestamp\": \"2026-11-27T05:11:57.530Z\"\n}"
+              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Account 100118044984 is FROZEN\",\n  \"path\": \"/api/transactions/deposit\",\n  \"timestamp\": \"2026-11-27T05:25:17.158Z\"\n}"
             }
           ]
         },
@@ -2538,7 +2542,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100155594898\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": \"Identity verified at branch\",\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:11:57.063Z\",\n  \"updatedAt\": \"2026-11-27T05:11:57.000Z\"\n}"
+              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100118044984\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"ACTIVE\",\n  \"statusReason\": \"Identity verified at branch\",\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:25:16.721Z\",\n  \"updatedAt\": \"2026-11-27T05:25:17.000Z\"\n}"
             }
           ]
         },
@@ -2636,7 +2640,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/accounts/4/status\",\n  \"timestamp\": \"2026-11-27T05:11:57.713Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/accounts/4/status\",\n  \"timestamp\": \"2026-11-27T05:25:17.344Z\"\n}"
             }
           ]
         },
@@ -2704,7 +2708,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"You do not have access to this account\",\n  \"path\": \"/api/accounts/1\",\n  \"timestamp\": \"2026-11-27T05:11:57.808Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"You do not have access to this account\",\n  \"path\": \"/api/accounts/1\",\n  \"timestamp\": \"2026-11-27T05:25:17.438Z\"\n}"
             }
           ]
         },
@@ -2841,7 +2845,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100155594898\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"CLOSED\",\n  \"statusReason\": \"Closed by account holder\",\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:11:57.063Z\",\n  \"updatedAt\": \"2026-11-27T05:11:57.000Z\"\n}"
+              "body": "{\n  \"id\": 4,\n  \"accountNumber\": \"100118044984\",\n  \"nickname\": \"Japan Trip 2027\",\n  \"type\": \"SAVINGS\",\n  \"balance\": 0,\n  \"currency\": \"PHP\",\n  \"status\": \"CLOSED\",\n  \"statusReason\": \"Closed by account holder\",\n  \"userId\": 3,\n  \"owner\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"email\": \"juan.delacruz@pulsebank.test\"\n  },\n  \"createdAt\": \"2026-11-27T05:25:16.721Z\",\n  \"updatedAt\": \"2026-11-27T05:25:17.000Z\"\n}"
             }
           ]
         },
@@ -2909,7 +2913,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Account still has a balance of 15000.00 PHP. Withdraw or transfer it first.\",\n  \"path\": \"/api/accounts/2\",\n  \"timestamp\": \"2026-11-27T05:11:58.062Z\"\n}"
+              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Account still has a balance of 15000.00 PHP. Withdraw or transfer it first.\",\n  \"path\": \"/api/accounts/2\",\n  \"timestamp\": \"2026-11-27T05:25:17.720Z\"\n}"
             }
           ]
         },
@@ -3000,7 +3004,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"data\": [\n    {\n      \"id\": 5,\n      \"referenceNo\": \"TXN-SEED-0005\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 55000,\n      \"status\": \"ON_HOLD\",\n      \"description\": \"Payment for motorcycle\",\n      \"remarks\": \"On hold pending fraud review\",\n      \"sourceAccountId\": 3,\n      \"sourceAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"destinationAccountId\": 1,\n      \"destinationAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"initiatedById\": 4,\n      \"initiatedBy\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": {\n        \"id\": 1,\n        \"ruleCode\": \"LARGE_AMOUNT\",\n        \"riskScore\": 60,\n        \"reason\": \"Amount 55000.00 is at or above the PHP 50,000 threshold\",\n        \"status\": \"OPEN\"\n      },\n      \"createdAt\": \"2026-11-26T05:11:51.318Z\",\n      \"updatedAt\": \"2026-11-26T05:11:51.318Z\"\n    },\n    {\n      \"id\": 4,\n      \"referenceNo\": \"TXN-SEED-0004\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 2500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Dinner share\",\n      \"remarks\": null,\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-10-28T05:11:51.318Z\",\n      \"updatedAt\": \"2026-10-28T05:11:51.318Z\"\n    },\n    {\n      \"id\": 1,\n      \"referenceNo\": \"TXN-SEED-0001\",\n      \"type\": \"DEPOSIT\",\n      \"amount\": 127500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Initial deposit\",\n      \"remarks\": null,\n      \"sourceAccountId\": null,\n      \"sourceAccount\": null,\n      \"destinationAccountId\": 1,\n      \"destinationAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"initiatedById\": 2,\n      \"initiatedBy\": {\n        \"id\": 2,\n        \"fullName\": \"Carlo Mendoza\",\n        \"role\": \"STAFF\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-09-28T05:11:51.318Z\",\n      \"updatedAt\": \"2026-09-28T05:11:51.318Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 3,\n    \"totalPages\": 1\n  }\n}"
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 5,\n      \"referenceNo\": \"TXN-SEED-0005\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 55000,\n      \"status\": \"ON_HOLD\",\n      \"description\": \"Payment for motorcycle\",\n      \"remarks\": \"On hold pending fraud review\",\n      \"sourceAccountId\": 3,\n      \"sourceAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"destinationAccountId\": 1,\n      \"destinationAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"initiatedById\": 4,\n      \"initiatedBy\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": {\n        \"id\": 1,\n        \"ruleCode\": \"LARGE_AMOUNT\",\n        \"riskScore\": 60,\n        \"reason\": \"Amount 55000.00 is at or above the PHP 50,000 threshold\",\n        \"status\": \"OPEN\"\n      },\n      \"createdAt\": \"2026-11-26T05:25:09.476Z\",\n      \"updatedAt\": \"2026-11-26T05:25:09.476Z\"\n    },\n    {\n      \"id\": 4,\n      \"referenceNo\": \"TXN-SEED-0004\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 2500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Dinner share\",\n      \"remarks\": null,\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-10-28T05:25:09.476Z\",\n      \"updatedAt\": \"2026-10-28T05:25:09.476Z\"\n    },\n    {\n      \"id\": 1,\n      \"referenceNo\": \"TXN-SEED-0001\",\n      \"type\": \"DEPOSIT\",\n      \"amount\": 127500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Initial deposit\",\n      \"remarks\": null,\n      \"sourceAccountId\": null,\n      \"sourceAccount\": null,\n      \"destinationAccountId\": 1,\n      \"destinationAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"initiatedById\": 2,\n      \"initiatedBy\": {\n        \"id\": 2,\n        \"fullName\": \"Carlo Mendoza\",\n        \"role\": \"STAFF\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-09-28T05:25:09.476Z\",\n      \"updatedAt\": \"2026-09-28T05:25:09.476Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 20,\n    \"total\": 3,\n    \"totalPages\": 1\n  }\n}"
             }
           ]
         }
@@ -3105,7 +3109,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-F434E91D\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Salary - November\",\n  \"remarks\": null,\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:11:58.251Z\",\n  \"updatedAt\": \"2026-11-27T05:11:58.251Z\"\n}"
+              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-8689C57C\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Salary - November\",\n  \"remarks\": null,\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:25:17.895Z\",\n  \"updatedAt\": \"2026-11-27T05:25:17.895Z\"\n}"
             }
           ]
         },
@@ -3203,7 +3207,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 7,\n  \"referenceNo\": \"TXN-20261127-A25B7782\",\n  \"type\": \"WITHDRAWAL\",\n  \"amount\": 1000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"ATM withdrawal\",\n  \"remarks\": null,\n  \"sourceAccountId\": 1,\n  \"sourceAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"destinationAccountId\": null,\n  \"destinationAccount\": null,\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:11:58.329Z\",\n  \"updatedAt\": \"2026-11-27T05:11:58.329Z\"\n}"
+              "body": "{\n  \"id\": 7,\n  \"referenceNo\": \"TXN-20261127-DD246934\",\n  \"type\": \"WITHDRAWAL\",\n  \"amount\": 1000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"ATM withdrawal\",\n  \"remarks\": null,\n  \"sourceAccountId\": 1,\n  \"sourceAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"destinationAccountId\": null,\n  \"destinationAccount\": null,\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:25:17.992Z\",\n  \"updatedAt\": \"2026-11-27T05:25:17.992Z\"\n}"
             }
           ]
         },
@@ -3302,7 +3306,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 8,\n  \"referenceNo\": \"TXN-20261127-E6C6335D\",\n  \"type\": \"TRANSFER\",\n  \"amount\": 1500,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Rent share\",\n  \"remarks\": null,\n  \"sourceAccountId\": 1,\n  \"sourceAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"destinationAccountId\": 3,\n  \"destinationAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:11:58.423Z\",\n  \"updatedAt\": \"2026-11-27T05:11:58.423Z\"\n}"
+              "body": "{\n  \"id\": 8,\n  \"referenceNo\": \"TXN-20261127-810EE094\",\n  \"type\": \"TRANSFER\",\n  \"amount\": 1500,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Rent share\",\n  \"remarks\": null,\n  \"sourceAccountId\": 1,\n  \"sourceAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"destinationAccountId\": 3,\n  \"destinationAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:25:18.086Z\",\n  \"updatedAt\": \"2026-11-27T05:25:18.086Z\"\n}"
             }
           ]
         },
@@ -3399,7 +3403,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Insufficient funds. Available balance: 15000.00 PHP\",\n  \"path\": \"/api/transactions/withdraw\",\n  \"timestamp\": \"2026-11-27T05:11:58.511Z\"\n}"
+              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Insufficient funds. Available balance: 15000.00 PHP\",\n  \"path\": \"/api/transactions/withdraw\",\n  \"timestamp\": \"2026-11-27T05:25:18.177Z\"\n}"
             }
           ]
         },
@@ -3496,7 +3500,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 400,\n  \"error\": \"Bad Request\",\n  \"message\": [\n    \"destinationAccountNumber must be a 12-digit account number\",\n    \"amount must not be less than 1\"\n  ],\n  \"path\": \"/api/transactions/transfer\",\n  \"timestamp\": \"2026-11-27T05:11:58.608Z\"\n}"
+              "body": "{\n  \"statusCode\": 400,\n  \"error\": \"Bad Request\",\n  \"message\": [\n    \"destinationAccountNumber must be a 12-digit account number\",\n    \"amount must not be less than 1\"\n  ],\n  \"path\": \"/api/transactions/transfer\",\n  \"timestamp\": \"2026-11-27T05:25:18.270Z\"\n}"
             }
           ]
         },
@@ -3592,7 +3596,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 400,\n  \"error\": \"Bad Request\",\n  \"message\": \"Source and destination accounts must be different\",\n  \"path\": \"/api/transactions/transfer\",\n  \"timestamp\": \"2026-11-27T05:11:58.684Z\"\n}"
+              "body": "{\n  \"statusCode\": 400,\n  \"error\": \"Bad Request\",\n  \"message\": \"Source and destination accounts must be different\",\n  \"path\": \"/api/transactions/transfer\",\n  \"timestamp\": \"2026-11-27T05:25:18.349Z\"\n}"
             }
           ]
         },
@@ -3692,7 +3696,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 9,\n  \"referenceNo\": \"TXN-20261127-78F2307F\",\n  \"type\": \"TRANSFER\",\n  \"amount\": 60000,\n  \"status\": \"ON_HOLD\",\n  \"description\": \"Car down payment\",\n  \"remarks\": \"On hold pending fraud review\",\n  \"sourceAccountId\": 1,\n  \"sourceAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"destinationAccountId\": 3,\n  \"destinationAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": {\n    \"id\": 2,\n    \"ruleCode\": \"LARGE_AMOUNT\",\n    \"riskScore\": 60,\n    \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n    \"status\": \"OPEN\"\n  },\n  \"createdAt\": \"2026-11-27T05:11:58.785Z\",\n  \"updatedAt\": \"2026-11-27T05:11:58.785Z\"\n}"
+              "body": "{\n  \"id\": 9,\n  \"referenceNo\": \"TXN-20261127-A3DD6706\",\n  \"type\": \"TRANSFER\",\n  \"amount\": 60000,\n  \"status\": \"ON_HOLD\",\n  \"description\": \"Car down payment\",\n  \"remarks\": \"On hold pending fraud review\",\n  \"sourceAccountId\": 1,\n  \"sourceAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"destinationAccountId\": 3,\n  \"destinationAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": {\n    \"id\": 2,\n    \"ruleCode\": \"LARGE_AMOUNT\",\n    \"riskScore\": 60,\n    \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n    \"status\": \"OPEN\"\n  },\n  \"createdAt\": \"2026-11-27T05:25:18.446Z\",\n  \"updatedAt\": \"2026-11-27T05:25:18.446Z\"\n}"
             }
           ]
         },
@@ -3787,7 +3791,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"data\": [\n    {\n      \"id\": 9,\n      \"referenceNo\": \"TXN-20261127-78F2307F\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 60000,\n      \"status\": \"ON_HOLD\",\n      \"description\": \"Car down payment\",\n      \"remarks\": \"On hold pending fraud review\",\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": {\n        \"id\": 2,\n        \"ruleCode\": \"LARGE_AMOUNT\",\n        \"riskScore\": 60,\n        \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n        \"status\": \"OPEN\"\n      },\n      \"createdAt\": \"2026-11-27T05:11:58.785Z\",\n      \"updatedAt\": \"2026-11-27T05:11:58.785Z\"\n    },\n    {\n      \"id\": 8,\n      \"referenceNo\": \"TXN-20261127-E6C6335D\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 1500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Rent share\",\n      \"remarks\": null,\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-11-27T05:11:58.423Z\",\n      \"updatedAt\": \"2026-11-27T05:11:58.423Z\"\n    },\n    {\n      \"id\": 5,\n      \"referenceNo\": \"TXN-SEED-0005\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 55000,\n      \"status\": \"ON_HOLD\",\n      \"description\": \"Payment for motorcycle\",\n      \"remarks\": \"On hold pending fraud review\",\n      \"sourceAccountId\": 3,\n      \"sourceAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"destinationAccountId\": 1,\n      \"destinationAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"initiatedById\": 4,\n      \"initiatedBy\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": {\n        \"id\": 1,\n        \"ruleCode\": \"LARGE_AMOUNT\",\n        \"riskScore\": 60,\n        \"reason\": \"Amount 55000.00 is at or above the PHP 50,000 threshold\",\n        \"status\": \"OPEN\"\n      },\n      \"createdAt\": \"2026-11-26T05:11:51.318Z\",\n      \"updatedAt\": \"2026-11-26T05:11:51.318Z\"\n    },\n    {\n      \"id\": 4,\n      \"referenceNo\": \"TXN-SEED-0004\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 2500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Dinner share\",\n      \"remarks\": null,\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-10-28T05:11:51.318Z\",\n      \"updatedAt\": \"2026-10-28T05:11:51.318Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 4,\n    \"totalPages\": 1\n  }\n}"
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 9,\n      \"referenceNo\": \"TXN-20261127-A3DD6706\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 60000,\n      \"status\": \"ON_HOLD\",\n      \"description\": \"Car down payment\",\n      \"remarks\": \"On hold pending fraud review\",\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": {\n        \"id\": 2,\n        \"ruleCode\": \"LARGE_AMOUNT\",\n        \"riskScore\": 60,\n        \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n        \"status\": \"OPEN\"\n      },\n      \"createdAt\": \"2026-11-27T05:25:18.446Z\",\n      \"updatedAt\": \"2026-11-27T05:25:18.446Z\"\n    },\n    {\n      \"id\": 8,\n      \"referenceNo\": \"TXN-20261127-810EE094\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 1500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Rent share\",\n      \"remarks\": null,\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-11-27T05:25:18.086Z\",\n      \"updatedAt\": \"2026-11-27T05:25:18.086Z\"\n    },\n    {\n      \"id\": 5,\n      \"referenceNo\": \"TXN-SEED-0005\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 55000,\n      \"status\": \"ON_HOLD\",\n      \"description\": \"Payment for motorcycle\",\n      \"remarks\": \"On hold pending fraud review\",\n      \"sourceAccountId\": 3,\n      \"sourceAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"destinationAccountId\": 1,\n      \"destinationAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"initiatedById\": 4,\n      \"initiatedBy\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": {\n        \"id\": 1,\n        \"ruleCode\": \"LARGE_AMOUNT\",\n        \"riskScore\": 60,\n        \"reason\": \"Amount 55000.00 is at or above the PHP 50,000 threshold\",\n        \"status\": \"OPEN\"\n      },\n      \"createdAt\": \"2026-11-26T05:25:09.476Z\",\n      \"updatedAt\": \"2026-11-26T05:25:09.476Z\"\n    },\n    {\n      \"id\": 4,\n      \"referenceNo\": \"TXN-SEED-0004\",\n      \"type\": \"TRANSFER\",\n      \"amount\": 2500,\n      \"status\": \"COMPLETED\",\n      \"description\": \"Dinner share\",\n      \"remarks\": null,\n      \"sourceAccountId\": 1,\n      \"sourceAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"destinationAccountId\": 3,\n      \"destinationAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"initiatedById\": 3,\n      \"initiatedBy\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"role\": \"CUSTOMER\"\n      },\n      \"fraudAlert\": null,\n      \"createdAt\": \"2026-10-28T05:25:09.476Z\",\n      \"updatedAt\": \"2026-10-28T05:25:09.476Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 4,\n    \"totalPages\": 1\n  }\n}"
             }
           ]
         },
@@ -3856,7 +3860,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-F434E91D\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Salary - November\",\n  \"remarks\": null,\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:11:58.251Z\",\n  \"updatedAt\": \"2026-11-27T05:11:58.251Z\"\n}"
+              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-8689C57C\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Salary - November\",\n  \"remarks\": null,\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:25:17.895Z\",\n  \"updatedAt\": \"2026-11-27T05:25:17.895Z\"\n}"
             }
           ]
         },
@@ -3953,7 +3957,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-F434E91D\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Salary - November (corrected)\",\n  \"remarks\": null,\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:11:58.251Z\",\n  \"updatedAt\": \"2026-11-27T05:11:59.000Z\"\n}"
+              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-8689C57C\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"COMPLETED\",\n  \"description\": \"Salary - November (corrected)\",\n  \"remarks\": null,\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:25:17.895Z\",\n  \"updatedAt\": \"2026-11-27T05:25:18.000Z\"\n}"
             }
           ]
         },
@@ -4021,7 +4025,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"You do not have access to this transaction\",\n  \"path\": \"/api/transactions/6\",\n  \"timestamp\": \"2026-11-27T05:11:59.152Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"You do not have access to this transaction\",\n  \"path\": \"/api/transactions/6\",\n  \"timestamp\": \"2026-11-27T05:25:18.838Z\"\n}"
             }
           ]
         },
@@ -4119,7 +4123,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/transactions/6/reverse\",\n  \"timestamp\": \"2026-11-27T05:11:59.246Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/transactions/6/reverse\",\n  \"timestamp\": \"2026-11-27T05:25:18.930Z\"\n}"
             }
           ]
         },
@@ -4218,7 +4222,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-F434E91D\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"REVERSED\",\n  \"description\": \"Salary - November (corrected)\",\n  \"remarks\": \"Duplicate deposit posted by teller\",\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:11:58.251Z\",\n  \"updatedAt\": \"2026-11-27T05:11:59.000Z\"\n}"
+              "body": "{\n  \"id\": 6,\n  \"referenceNo\": \"TXN-20261127-8689C57C\",\n  \"type\": \"DEPOSIT\",\n  \"amount\": 5000,\n  \"status\": \"REVERSED\",\n  \"description\": \"Salary - November (corrected)\",\n  \"remarks\": \"Duplicate deposit posted by teller\",\n  \"sourceAccountId\": null,\n  \"sourceAccount\": null,\n  \"destinationAccountId\": 1,\n  \"destinationAccount\": {\n    \"id\": 1,\n    \"accountNumber\": \"100100000001\"\n  },\n  \"initiatedById\": 3,\n  \"initiatedBy\": {\n    \"id\": 3,\n    \"fullName\": \"Juan Dela Cruz\",\n    \"role\": \"CUSTOMER\"\n  },\n  \"fraudAlert\": null,\n  \"createdAt\": \"2026-11-27T05:25:17.895Z\",\n  \"updatedAt\": \"2026-11-27T05:25:19.000Z\"\n}"
             }
           ]
         },
@@ -4316,7 +4320,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Only COMPLETED transactions can be reversed (this one is REVERSED)\",\n  \"path\": \"/api/transactions/6/reverse\",\n  \"timestamp\": \"2026-11-27T05:11:59.417Z\"\n}"
+              "body": "{\n  \"statusCode\": 422,\n  \"error\": \"Unprocessable Entity\",\n  \"message\": \"Only COMPLETED transactions can be reversed (this one is REVERSED)\",\n  \"path\": \"/api/transactions/6/reverse\",\n  \"timestamp\": \"2026-11-27T05:25:19.104Z\"\n}"
             }
           ]
         }
@@ -4472,7 +4476,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"data\": [\n    {\n      \"id\": 2,\n      \"transactionId\": 9,\n      \"transaction\": {\n        \"id\": 9,\n        \"referenceNo\": \"TXN-20261127-78F2307F\",\n        \"type\": \"TRANSFER\",\n        \"amount\": 60000,\n        \"status\": \"ON_HOLD\",\n        \"description\": \"Car down payment\",\n        \"remarks\": \"On hold pending fraud review\",\n        \"sourceAccountId\": 1,\n        \"sourceAccount\": {\n          \"id\": 1,\n          \"accountNumber\": \"100100000001\",\n          \"status\": \"ACTIVE\"\n        },\n        \"destinationAccountId\": 3,\n        \"destinationAccount\": {\n          \"id\": 3,\n          \"accountNumber\": \"100100000003\",\n          \"status\": \"ACTIVE\"\n        },\n        \"initiatedById\": 3,\n        \"createdAt\": \"2026-11-27T05:11:58.785Z\",\n        \"updatedAt\": \"2026-11-27T05:11:58.785Z\"\n      },\n      \"ruleCode\": \"LARGE_AMOUNT\",\n      \"riskScore\": 60,\n      \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n      \"status\": \"OPEN\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"reviewNote\": null,\n      \"reviewedAt\": null,\n      \"createdAt\": \"2026-11-27T05:11:58.786Z\"\n    },\n    {\n      \"id\": 1,\n      \"transactionId\": 5,\n      \"transaction\": {\n        \"id\": 5,\n        \"referenceNo\": \"TXN-SEED-0005\",\n        \"type\": \"TRANSFER\",\n        \"amount\": 55000,\n        \"status\": \"ON_HOLD\",\n        \"description\": \"Payment for motorcycle\",\n        \"remarks\": \"On hold pending fraud review\",\n        \"sourceAccountId\": 3,\n        \"sourceAccount\": {\n          \"id\": 3,\n          \"accountNumber\": \"100100000003\",\n          \"status\": \"ACTIVE\"\n        },\n        \"destinationAccountId\": 1,\n        \"destinationAccount\": {\n          \"id\": 1,\n          \"accountNumber\": \"100100000001\",\n          \"status\": \"ACTIVE\"\n        },\n        \"initiatedById\": 4,\n        \"createdAt\": \"2026-11-26T05:11:51.318Z\",\n        \"updatedAt\": \"2026-11-26T05:11:51.318Z\"\n      },\n      \"ruleCode\": \"LARGE_AMOUNT\",\n      \"riskScore\": 60,\n      \"reason\": \"Amount 55000.00 is at or above the PHP 50,000 threshold\",\n      \"status\": \"OPEN\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"reviewNote\": null,\n      \"reviewedAt\": null,\n      \"createdAt\": \"2026-11-27T05:11:51.355Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  }\n}"
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 2,\n      \"transactionId\": 9,\n      \"transaction\": {\n        \"id\": 9,\n        \"referenceNo\": \"TXN-20261127-A3DD6706\",\n        \"type\": \"TRANSFER\",\n        \"amount\": 60000,\n        \"status\": \"ON_HOLD\",\n        \"description\": \"Car down payment\",\n        \"remarks\": \"On hold pending fraud review\",\n        \"sourceAccountId\": 1,\n        \"sourceAccount\": {\n          \"id\": 1,\n          \"accountNumber\": \"100100000001\",\n          \"status\": \"ACTIVE\"\n        },\n        \"destinationAccountId\": 3,\n        \"destinationAccount\": {\n          \"id\": 3,\n          \"accountNumber\": \"100100000003\",\n          \"status\": \"ACTIVE\"\n        },\n        \"initiatedById\": 3,\n        \"createdAt\": \"2026-11-27T05:25:18.446Z\",\n        \"updatedAt\": \"2026-11-27T05:25:18.446Z\"\n      },\n      \"ruleCode\": \"LARGE_AMOUNT\",\n      \"riskScore\": 60,\n      \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n      \"status\": \"OPEN\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"reviewNote\": null,\n      \"reviewedAt\": null,\n      \"createdAt\": \"2026-11-27T05:25:18.448Z\"\n    },\n    {\n      \"id\": 1,\n      \"transactionId\": 5,\n      \"transaction\": {\n        \"id\": 5,\n        \"referenceNo\": \"TXN-SEED-0005\",\n        \"type\": \"TRANSFER\",\n        \"amount\": 55000,\n        \"status\": \"ON_HOLD\",\n        \"description\": \"Payment for motorcycle\",\n        \"remarks\": \"On hold pending fraud review\",\n        \"sourceAccountId\": 3,\n        \"sourceAccount\": {\n          \"id\": 3,\n          \"accountNumber\": \"100100000003\",\n          \"status\": \"ACTIVE\"\n        },\n        \"destinationAccountId\": 1,\n        \"destinationAccount\": {\n          \"id\": 1,\n          \"accountNumber\": \"100100000001\",\n          \"status\": \"ACTIVE\"\n        },\n        \"initiatedById\": 4,\n        \"createdAt\": \"2026-11-26T05:25:09.476Z\",\n        \"updatedAt\": \"2026-11-26T05:25:09.476Z\"\n      },\n      \"ruleCode\": \"LARGE_AMOUNT\",\n      \"riskScore\": 60,\n      \"reason\": \"Amount 55000.00 is at or above the PHP 50,000 threshold\",\n      \"status\": \"OPEN\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"reviewNote\": null,\n      \"reviewedAt\": null,\n      \"createdAt\": \"2026-11-26T05:25:09.518Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  }\n}"
             }
           ]
         },
@@ -4542,7 +4546,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 2,\n  \"transactionId\": 9,\n  \"transaction\": {\n    \"id\": 9,\n    \"referenceNo\": \"TXN-20261127-78F2307F\",\n    \"type\": \"TRANSFER\",\n    \"amount\": 60000,\n    \"status\": \"ON_HOLD\",\n    \"description\": \"Car down payment\",\n    \"remarks\": \"On hold pending fraud review\",\n    \"sourceAccountId\": 1,\n    \"sourceAccount\": {\n      \"id\": 1,\n      \"accountNumber\": \"100100000001\",\n      \"status\": \"ACTIVE\"\n    },\n    \"destinationAccountId\": 3,\n    \"destinationAccount\": {\n      \"id\": 3,\n      \"accountNumber\": \"100100000003\",\n      \"status\": \"ACTIVE\"\n    },\n    \"initiatedById\": 3,\n    \"createdAt\": \"2026-11-27T05:11:58.785Z\",\n    \"updatedAt\": \"2026-11-27T05:11:58.785Z\"\n  },\n  \"ruleCode\": \"LARGE_AMOUNT\",\n  \"riskScore\": 60,\n  \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n  \"status\": \"OPEN\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"reviewNote\": null,\n  \"reviewedAt\": null,\n  \"createdAt\": \"2026-11-27T05:11:58.786Z\"\n}"
+              "body": "{\n  \"id\": 2,\n  \"transactionId\": 9,\n  \"transaction\": {\n    \"id\": 9,\n    \"referenceNo\": \"TXN-20261127-A3DD6706\",\n    \"type\": \"TRANSFER\",\n    \"amount\": 60000,\n    \"status\": \"ON_HOLD\",\n    \"description\": \"Car down payment\",\n    \"remarks\": \"On hold pending fraud review\",\n    \"sourceAccountId\": 1,\n    \"sourceAccount\": {\n      \"id\": 1,\n      \"accountNumber\": \"100100000001\",\n      \"status\": \"ACTIVE\"\n    },\n    \"destinationAccountId\": 3,\n    \"destinationAccount\": {\n      \"id\": 3,\n      \"accountNumber\": \"100100000003\",\n      \"status\": \"ACTIVE\"\n    },\n    \"initiatedById\": 3,\n    \"createdAt\": \"2026-11-27T05:25:18.446Z\",\n    \"updatedAt\": \"2026-11-27T05:25:18.446Z\"\n  },\n  \"ruleCode\": \"LARGE_AMOUNT\",\n  \"riskScore\": 60,\n  \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n  \"status\": \"OPEN\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"reviewNote\": null,\n  \"reviewedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:18.448Z\"\n}"
             }
           ]
         },
@@ -4642,7 +4646,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 2,\n  \"transactionId\": 9,\n  \"transaction\": {\n    \"id\": 9,\n    \"referenceNo\": \"TXN-20261127-78F2307F\",\n    \"type\": \"TRANSFER\",\n    \"amount\": 60000,\n    \"status\": \"COMPLETED\",\n    \"description\": \"Car down payment\",\n    \"remarks\": \"Released after fraud review\",\n    \"sourceAccountId\": 1,\n    \"sourceAccount\": {\n      \"id\": 1,\n      \"accountNumber\": \"100100000001\",\n      \"status\": \"ACTIVE\"\n    },\n    \"destinationAccountId\": 3,\n    \"destinationAccount\": {\n      \"id\": 3,\n      \"accountNumber\": \"100100000003\",\n      \"status\": \"ACTIVE\"\n    },\n    \"initiatedById\": 3,\n    \"createdAt\": \"2026-11-27T05:11:58.785Z\",\n    \"updatedAt\": \"2026-11-27T05:11:59.000Z\"\n  },\n  \"ruleCode\": \"LARGE_AMOUNT\",\n  \"riskScore\": 60,\n  \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n  \"status\": \"CLEARED\",\n  \"reviewedById\": 2,\n  \"reviewedBy\": {\n    \"id\": 2,\n    \"fullName\": \"Carlo Mendoza\"\n  },\n  \"reviewNote\": \"Customer confirmed the transfer via phone call\",\n  \"reviewedAt\": \"2026-11-27T05:11:59.000Z\",\n  \"createdAt\": \"2026-11-27T05:11:58.786Z\"\n}"
+              "body": "{\n  \"id\": 2,\n  \"transactionId\": 9,\n  \"transaction\": {\n    \"id\": 9,\n    \"referenceNo\": \"TXN-20261127-A3DD6706\",\n    \"type\": \"TRANSFER\",\n    \"amount\": 60000,\n    \"status\": \"COMPLETED\",\n    \"description\": \"Car down payment\",\n    \"remarks\": \"Released after fraud review\",\n    \"sourceAccountId\": 1,\n    \"sourceAccount\": {\n      \"id\": 1,\n      \"accountNumber\": \"100100000001\",\n      \"status\": \"ACTIVE\"\n    },\n    \"destinationAccountId\": 3,\n    \"destinationAccount\": {\n      \"id\": 3,\n      \"accountNumber\": \"100100000003\",\n      \"status\": \"ACTIVE\"\n    },\n    \"initiatedById\": 3,\n    \"createdAt\": \"2026-11-27T05:25:18.446Z\",\n    \"updatedAt\": \"2026-11-27T05:25:19.000Z\"\n  },\n  \"ruleCode\": \"LARGE_AMOUNT\",\n  \"riskScore\": 60,\n  \"reason\": \"Amount 60000.00 is at or above the PHP 50,000 threshold\",\n  \"status\": \"CLEARED\",\n  \"reviewedById\": 2,\n  \"reviewedBy\": {\n    \"id\": 2,\n    \"fullName\": \"Carlo Mendoza\"\n  },\n  \"reviewNote\": \"Customer confirmed the transfer via phone call\",\n  \"reviewedAt\": \"2026-11-27T05:25:19.000Z\",\n  \"createdAt\": \"2026-11-27T05:25:18.448Z\"\n}"
             }
           ]
         },
@@ -4740,7 +4744,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"Fraud alert #2 was already reviewed (CLEARED)\",\n  \"path\": \"/api/fraud-alerts/2/review\",\n  \"timestamp\": \"2026-11-27T05:11:59.876Z\"\n}"
+              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"Fraud alert #2 was already reviewed (CLEARED)\",\n  \"path\": \"/api/fraud-alerts/2/review\",\n  \"timestamp\": \"2026-11-27T05:25:19.527Z\"\n}"
             }
           ]
         },
@@ -4806,7 +4810,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/fraud-alerts\",\n  \"timestamp\": \"2026-11-27T05:11:59.966Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/fraud-alerts\",\n  \"timestamp\": \"2026-11-27T05:25:19.561Z\"\n}"
             }
           ]
         },
@@ -4874,7 +4878,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: ADMIN\",\n  \"path\": \"/api/fraud-alerts/2\",\n  \"timestamp\": \"2026-11-27T05:12:00.062Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: ADMIN\",\n  \"path\": \"/api/fraud-alerts/2\",\n  \"timestamp\": \"2026-11-27T05:25:19.651Z\"\n}"
             }
           ]
         },
@@ -5046,7 +5050,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 50000,\n  \"interestRate\": 8,\n  \"termMonths\": 12,\n  \"monthlyAmortization\": 4349.42,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:12:00.252Z\",\n  \"updatedAt\": \"2026-11-27T05:12:00.252Z\"\n}"
+              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 50000,\n  \"interestRate\": 8,\n  \"termMonths\": 12,\n  \"monthlyAmortization\": 4349.42,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:19.851Z\",\n  \"updatedAt\": \"2026-11-27T05:25:19.851Z\"\n}"
             }
           ]
         },
@@ -5115,7 +5119,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 50000,\n  \"interestRate\": 8,\n  \"termMonths\": 12,\n  \"monthlyAmortization\": 4349.42,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:12:00.252Z\",\n  \"updatedAt\": \"2026-11-27T05:12:00.252Z\"\n}"
+              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 50000,\n  \"interestRate\": 8,\n  \"termMonths\": 12,\n  \"monthlyAmortization\": 4349.42,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:19.851Z\",\n  \"updatedAt\": \"2026-11-27T05:25:19.851Z\"\n}"
             }
           ]
         },
@@ -5213,7 +5217,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 60000,\n  \"interestRate\": 10,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 2768.7,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:12:00.252Z\",\n  \"updatedAt\": \"2026-11-27T05:12:00.000Z\"\n}"
+              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 60000,\n  \"interestRate\": 10,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 2768.7,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:19.851Z\",\n  \"updatedAt\": \"2026-11-27T05:25:20.000Z\"\n}"
             }
           ]
         },
@@ -5307,7 +5311,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"You already have a pending loan application\",\n  \"path\": \"/api/loans\",\n  \"timestamp\": \"2026-11-27T05:12:00.529Z\"\n}"
+              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"You already have a pending loan application\",\n  \"path\": \"/api/loans\",\n  \"timestamp\": \"2026-11-27T05:25:20.126Z\"\n}"
             }
           ]
         },
@@ -5405,7 +5409,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/loans/2/review\",\n  \"timestamp\": \"2026-11-27T05:12:00.621Z\"\n}"
+              "body": "{\n  \"statusCode\": 403,\n  \"error\": \"Forbidden\",\n  \"message\": \"This action requires one of these roles: STAFF, ADMIN\",\n  \"path\": \"/api/loans/2/review\",\n  \"timestamp\": \"2026-11-27T05:25:20.219Z\"\n}"
             }
           ]
         },
@@ -5484,7 +5488,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"data\": [\n    {\n      \"id\": 2,\n      \"userId\": 4,\n      \"applicant\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"email\": \"maria.santos@pulsebank.test\"\n      },\n      \"disbursementAccountId\": 3,\n      \"disbursementAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"principal\": 60000,\n      \"interestRate\": 10,\n      \"termMonths\": 24,\n      \"monthlyAmortization\": 2768.7,\n      \"purpose\": \"Small sari-sari store capital\",\n      \"status\": \"PENDING\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"decisionNote\": null,\n      \"reviewedAt\": null,\n      \"disbursementTransactionId\": null,\n      \"disbursementTransaction\": null,\n      \"disbursedAt\": null,\n      \"createdAt\": \"2026-11-27T05:12:00.252Z\",\n      \"updatedAt\": \"2026-11-27T05:12:00.000Z\"\n    },\n    {\n      \"id\": 1,\n      \"userId\": 3,\n      \"applicant\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"disbursementAccountId\": 1,\n      \"disbursementAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"principal\": 100000,\n      \"interestRate\": 10,\n      \"termMonths\": 24,\n      \"monthlyAmortization\": 4614.49,\n      \"purpose\": \"Home renovation\",\n      \"status\": \"PENDING\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"decisionNote\": null,\n      \"reviewedAt\": null,\n      \"disbursementTransactionId\": null,\n      \"disbursementTransaction\": null,\n      \"disbursedAt\": null,\n      \"createdAt\": \"2026-11-27T05:11:51.360Z\",\n      \"updatedAt\": \"2026-11-27T05:11:51.360Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  }\n}"
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 2,\n      \"userId\": 4,\n      \"applicant\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"email\": \"maria.santos@pulsebank.test\"\n      },\n      \"disbursementAccountId\": 3,\n      \"disbursementAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"principal\": 60000,\n      \"interestRate\": 10,\n      \"termMonths\": 24,\n      \"monthlyAmortization\": 2768.7,\n      \"purpose\": \"Small sari-sari store capital\",\n      \"status\": \"PENDING\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"decisionNote\": null,\n      \"reviewedAt\": null,\n      \"disbursementTransactionId\": null,\n      \"disbursementTransaction\": null,\n      \"disbursedAt\": null,\n      \"createdAt\": \"2026-11-27T05:25:19.851Z\",\n      \"updatedAt\": \"2026-11-27T05:25:20.000Z\"\n    },\n    {\n      \"id\": 1,\n      \"userId\": 3,\n      \"applicant\": {\n        \"id\": 3,\n        \"fullName\": \"Juan Dela Cruz\",\n        \"email\": \"juan.delacruz@pulsebank.test\"\n      },\n      \"disbursementAccountId\": 1,\n      \"disbursementAccount\": {\n        \"id\": 1,\n        \"accountNumber\": \"100100000001\"\n      },\n      \"principal\": 100000,\n      \"interestRate\": 10,\n      \"termMonths\": 24,\n      \"monthlyAmortization\": 4614.49,\n      \"purpose\": \"Home renovation\",\n      \"status\": \"PENDING\",\n      \"reviewedById\": null,\n      \"reviewedBy\": null,\n      \"decisionNote\": null,\n      \"reviewedAt\": null,\n      \"disbursementTransactionId\": null,\n      \"disbursementTransaction\": null,\n      \"disbursedAt\": null,\n      \"createdAt\": \"2026-11-24T05:25:09.519Z\",\n      \"updatedAt\": \"2026-11-24T05:25:09.519Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  }\n}"
             }
           ]
         },
@@ -5584,7 +5588,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 60000,\n  \"interestRate\": 9.5,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 2754.87,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"APPROVED\",\n  \"reviewedById\": 2,\n  \"reviewedBy\": {\n    \"id\": 2,\n    \"fullName\": \"Carlo Mendoza\"\n  },\n  \"decisionNote\": \"Good credit standing, stable income\",\n  \"reviewedAt\": \"2026-11-27T05:12:00.000Z\",\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:12:00.252Z\",\n  \"updatedAt\": \"2026-11-27T05:12:00.000Z\"\n}"
+              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 60000,\n  \"interestRate\": 9.5,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 2754.87,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"APPROVED\",\n  \"reviewedById\": 2,\n  \"reviewedBy\": {\n    \"id\": 2,\n    \"fullName\": \"Carlo Mendoza\"\n  },\n  \"decisionNote\": \"Good credit standing, stable income\",\n  \"reviewedAt\": \"2026-11-27T05:25:20.000Z\",\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:19.851Z\",\n  \"updatedAt\": \"2026-11-27T05:25:20.000Z\"\n}"
             }
           ]
         },
@@ -5652,7 +5656,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"Loans with status APPROVED cannot be deleted\",\n  \"path\": \"/api/loans/2\",\n  \"timestamp\": \"2026-11-27T05:12:00.902Z\"\n}"
+              "body": "{\n  \"statusCode\": 409,\n  \"error\": \"Conflict\",\n  \"message\": \"Loans with status APPROVED cannot be deleted\",\n  \"path\": \"/api/loans/2\",\n  \"timestamp\": \"2026-11-27T05:25:20.484Z\"\n}"
             }
           ]
         },
@@ -5724,7 +5728,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 60000,\n  \"interestRate\": 9.5,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 2754.87,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"DISBURSED\",\n  \"reviewedById\": 2,\n  \"reviewedBy\": {\n    \"id\": 2,\n    \"fullName\": \"Carlo Mendoza\"\n  },\n  \"decisionNote\": \"Good credit standing, stable income\",\n  \"reviewedAt\": \"2026-11-27T05:12:00.000Z\",\n  \"disbursementTransactionId\": 10,\n  \"disbursementTransaction\": {\n    \"id\": 10,\n    \"referenceNo\": \"TXN-20261127-E620E5D7\"\n  },\n  \"disbursedAt\": \"2026-11-27T05:12:01.000Z\",\n  \"createdAt\": \"2026-11-27T05:12:00.252Z\",\n  \"updatedAt\": \"2026-11-27T05:12:01.000Z\"\n}"
+              "body": "{\n  \"id\": 2,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 60000,\n  \"interestRate\": 9.5,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 2754.87,\n  \"purpose\": \"Small sari-sari store capital\",\n  \"status\": \"DISBURSED\",\n  \"reviewedById\": 2,\n  \"reviewedBy\": {\n    \"id\": 2,\n    \"fullName\": \"Carlo Mendoza\"\n  },\n  \"decisionNote\": \"Good credit standing, stable income\",\n  \"reviewedAt\": \"2026-11-27T05:25:20.000Z\",\n  \"disbursementTransactionId\": 10,\n  \"disbursementTransaction\": {\n    \"id\": 10,\n    \"referenceNo\": \"TXN-20261127-4EAF22F4\"\n  },\n  \"disbursedAt\": \"2026-11-27T05:25:20.000Z\",\n  \"createdAt\": \"2026-11-27T05:25:19.851Z\",\n  \"updatedAt\": \"2026-11-27T05:25:20.000Z\"\n}"
             }
           ]
         },
@@ -5819,7 +5823,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"id\": 3,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 15000,\n  \"interestRate\": 8,\n  \"termMonths\": 6,\n  \"monthlyAmortization\": 2558.66,\n  \"purpose\": \"Laptop for online classes\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:12:01.081Z\",\n  \"updatedAt\": \"2026-11-27T05:12:01.081Z\"\n}"
+              "body": "{\n  \"id\": 3,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 15000,\n  \"interestRate\": 8,\n  \"termMonths\": 6,\n  \"monthlyAmortization\": 2558.66,\n  \"purpose\": \"Laptop for online classes\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:20.655Z\",\n  \"updatedAt\": \"2026-11-27T05:25:20.655Z\"\n}"
             }
           ]
         },
@@ -5955,7 +5959,7 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"statusCode\": 404,\n  \"error\": \"Not Found\",\n  \"message\": \"Loan #3 not found\",\n  \"path\": \"/api/loans/3\",\n  \"timestamp\": \"2026-11-27T05:12:01.201Z\"\n}"
+              "body": "{\n  \"statusCode\": 404,\n  \"error\": \"Not Found\",\n  \"message\": \"Loan #3 not found\",\n  \"path\": \"/api/loans/3\",\n  \"timestamp\": \"2026-11-27T05:25:20.793Z\"\n}"
             }
           ]
         },
@@ -6022,7 +6026,564 @@
                   "value": "application/json; charset=utf-8"
                 }
               ],
-              "body": "{\n  \"data\": [\n    {\n      \"id\": 2,\n      \"userId\": 4,\n      \"applicant\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"email\": \"maria.santos@pulsebank.test\"\n      },\n      \"disbursementAccountId\": 3,\n      \"disbursementAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"principal\": 60000,\n      \"interestRate\": 9.5,\n      \"termMonths\": 24,\n      \"monthlyAmortization\": 2754.87,\n      \"purpose\": \"Small sari-sari store capital\",\n      \"status\": \"DISBURSED\",\n      \"reviewedById\": 2,\n      \"reviewedBy\": {\n        \"id\": 2,\n        \"fullName\": \"Carlo Mendoza\"\n      },\n      \"decisionNote\": \"Good credit standing, stable income\",\n      \"reviewedAt\": \"2026-11-27T05:12:00.000Z\",\n      \"disbursementTransactionId\": 10,\n      \"disbursementTransaction\": {\n        \"id\": 10,\n        \"referenceNo\": \"TXN-20261127-E620E5D7\"\n      },\n      \"disbursedAt\": \"2026-11-27T05:12:01.000Z\",\n      \"createdAt\": \"2026-11-27T05:12:00.252Z\",\n      \"updatedAt\": \"2026-11-27T05:12:01.000Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  }\n}"
+              "body": "{\n  \"data\": [\n    {\n      \"id\": 2,\n      \"userId\": 4,\n      \"applicant\": {\n        \"id\": 4,\n        \"fullName\": \"Maria Santos\",\n        \"email\": \"maria.santos@pulsebank.test\"\n      },\n      \"disbursementAccountId\": 3,\n      \"disbursementAccount\": {\n        \"id\": 3,\n        \"accountNumber\": \"100100000003\"\n      },\n      \"principal\": 60000,\n      \"interestRate\": 9.5,\n      \"termMonths\": 24,\n      \"monthlyAmortization\": 2754.87,\n      \"purpose\": \"Small sari-sari store capital\",\n      \"status\": \"DISBURSED\",\n      \"reviewedById\": 2,\n      \"reviewedBy\": {\n        \"id\": 2,\n        \"fullName\": \"Carlo Mendoza\"\n      },\n      \"decisionNote\": \"Good credit standing, stable income\",\n      \"reviewedAt\": \"2026-11-27T05:25:20.000Z\",\n      \"disbursementTransactionId\": 10,\n      \"disbursementTransaction\": {\n        \"id\": 10,\n        \"referenceNo\": \"TXN-20261127-4EAF22F4\"\n      },\n      \"disbursedAt\": \"2026-11-27T05:25:20.000Z\",\n      \"createdAt\": \"2026-11-27T05:25:19.851Z\",\n      \"updatedAt\": \"2026-11-27T05:25:20.000Z\"\n    }\n  ],\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "7. Video demo - CRUD sequence (Loans)",
+      "description": "The exact order used in the demo video: log in, then Create -> Read -> Update -> Delete a loan application, then call a protected route without a token. Works on a freshly seeded database.",
+      "item": [
+        {
+          "name": "Demo 1 - Login (Maria)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", () => pm.response.to.have.status(200));",
+                  "pm.test(\"Body has 'accessToken'\", () => pm.expect(pm.response.json()).to.have.property(\"accessToken\"));",
+                  "pm.test(\".tokenType is \\\"Bearer\\\"\", () => pm.expect(pm.response.json().tokenType).to.eql(\"Bearer\"));",
+                  "pm.collectionVariables.set(\"customer2Token\", pm.response.json().accessToken);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
+            "description": "Logs in as maria.santos@pulsebank.test and stores the JWT in the collection variable `customer2Token`.",
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"maria.santos@pulsebank.test\",\n  \"password\": \"Customer@1234\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/auth/login",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"maria.santos@pulsebank.test\",\n  \"password\": \"Customer@1234\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "body": "{\n  \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n  \"tokenType\": \"Bearer\",\n  \"expiresIn\": \"1h\",\n  \"user\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\",\n    \"role\": \"CUSTOMER\"\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Demo 2 - CREATE loan application",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 201\", () => pm.response.to.have.status(201));",
+                  "pm.test(\".status is \\\"PENDING\\\"\", () => pm.expect(pm.response.json().status).to.eql(\"PENDING\"));",
+                  "pm.collectionVariables.set(\"demoLoanId\", pm.response.json().id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/loans",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loans"
+              ]
+            },
+            "description": "",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer2Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"principal\": 80000,\n  \"termMonths\": 24,\n  \"purpose\": \"Tuition fee for next semester\",\n  \"disbursementAccountId\": 3\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/loans",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "loans"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"principal\": 80000,\n  \"termMonths\": 24,\n  \"purpose\": \"Tuition fee for next semester\",\n  \"disbursementAccountId\": 3\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "body": "{\n  \"id\": 4,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 80000,\n  \"interestRate\": 10,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 3691.59,\n  \"purpose\": \"Tuition fee for next semester\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:21.142Z\",\n  \"updatedAt\": \"2026-11-27T05:25:21.142Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Demo 3 - READ loan application",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", () => pm.response.to.have.status(200));",
+                  "pm.test(\".purpose is \\\"Tuition fee for next semester\\\"\", () => pm.expect(pm.response.json().purpose).to.eql(\"Tuition fee for next semester\"));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loans",
+                "{{demoLoanId}}"
+              ]
+            },
+            "description": "",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer2Token}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "loans",
+                    "{{demoLoanId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "body": "{\n  \"id\": 4,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 80000,\n  \"interestRate\": 10,\n  \"termMonths\": 24,\n  \"monthlyAmortization\": 3691.59,\n  \"purpose\": \"Tuition fee for next semester\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:21.142Z\",\n  \"updatedAt\": \"2026-11-27T05:25:21.142Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Demo 4 - UPDATE loan application",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 200\", () => pm.response.to.have.status(200));",
+                  "pm.test(\".principal is 60000\", () => pm.expect(pm.response.json().principal).to.eql(60000));",
+                  "pm.test(\".interestRate is 8\", () => pm.expect(pm.response.json().interestRate).to.eql(8));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loans",
+                "{{demoLoanId}}"
+              ]
+            },
+            "description": "",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer2Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"principal\": 60000,\n  \"termMonths\": 12,\n  \"purpose\": \"Tuition fee and school supplies\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "loans",
+                    "{{demoLoanId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"principal\": 60000,\n  \"termMonths\": 12,\n  \"purpose\": \"Tuition fee and school supplies\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "body": "{\n  \"id\": 4,\n  \"userId\": 4,\n  \"applicant\": {\n    \"id\": 4,\n    \"fullName\": \"Maria Santos\",\n    \"email\": \"maria.santos@pulsebank.test\"\n  },\n  \"disbursementAccountId\": 3,\n  \"disbursementAccount\": {\n    \"id\": 3,\n    \"accountNumber\": \"100100000003\"\n  },\n  \"principal\": 60000,\n  \"interestRate\": 8,\n  \"termMonths\": 12,\n  \"monthlyAmortization\": 5219.31,\n  \"purpose\": \"Tuition fee and school supplies\",\n  \"status\": \"PENDING\",\n  \"reviewedById\": null,\n  \"reviewedBy\": null,\n  \"decisionNote\": null,\n  \"reviewedAt\": null,\n  \"disbursementTransactionId\": null,\n  \"disbursementTransaction\": null,\n  \"disbursedAt\": null,\n  \"createdAt\": \"2026-11-27T05:25:21.142Z\",\n  \"updatedAt\": \"2026-11-27T05:25:21.000Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Demo 5 - DELETE loan application",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 204\", () => pm.response.to.have.status(204));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loans",
+                "{{demoLoanId}}"
+              ]
+            },
+            "description": "",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer2Token}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "204 No Content",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "loans",
+                    "{{demoLoanId}}"
+                  ]
+                }
+              },
+              "status": "No Content",
+              "code": 204,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "body": ""
+            }
+          ]
+        },
+        {
+          "name": "Demo 6 - READ deleted loan (404)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 404\", () => pm.response.to.have.status(404));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loans",
+                "{{demoLoanId}}"
+              ]
+            },
+            "description": "",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{customer2Token}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "404 Not Found",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/loans/{{demoLoanId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "loans",
+                    "{{demoLoanId}}"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "body": "{\n  \"statusCode\": 404,\n  \"error\": \"Not Found\",\n  \"message\": \"Loan #4 not found\",\n  \"path\": \"/api/loans/4\",\n  \"timestamp\": \"2026-11-27T05:25:21.514Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Demo 7 - Protected route WITHOUT token (401)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Status code is 401\", () => pm.response.to.have.status(401));",
+                  "pm.test(\".message is \\\"Missing or invalid access token\\\"\", () => pm.expect(pm.response.json().message).to.eql(\"Missing or invalid access token\"));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/loans",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loans"
+              ]
+            },
+            "description": "",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": [
+            {
+              "name": "401 Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/loans",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "loans"
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "body": "{\n  \"statusCode\": 401,\n  \"error\": \"Unauthorized\",\n  \"message\": \"Missing or invalid access token\",\n  \"path\": \"/api/loans\",\n  \"timestamp\": \"2026-11-27T05:25:21.606Z\"\n}"
             }
           ]
         }
