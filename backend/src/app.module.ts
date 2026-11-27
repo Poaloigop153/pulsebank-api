@@ -11,6 +11,7 @@ import { JwtAuthGuard } from './common/guards/jwt-auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
 import { databaseConfig } from './database/database.config';
 import { FraudAlertsModule } from './fraud/fraud-alerts.module';
+import { LoansModule } from './loans/loans.module';
 import { TransactionsModule } from './transactions/transactions.module';
 import { UsersModule } from './users/users.module';
 
@@ -25,6 +26,7 @@ import { UsersModule } from './users/users.module';
     AccountsModule,
     TransactionsModule,
     FraudAlertsModule,
+    LoansModule,
   ],
   controllers: [AppController],
   providers: [

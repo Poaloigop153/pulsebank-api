@@ -99,8 +99,22 @@ export class UsersService {
     await this.usersRepository.update(id, { passwordHash });
   }
 
+  /**
+   * Hard delete is only allowed for users without banking records.
+   * Users with accounts or loans should be deactivated (isActive=false) instead,
+   * because financial history must be kept.
+   */
   async remove(id: number): Promise<void> {
-    const user = await this.findOne(id);
-    await this.usersRepository.remove(user);
+    const user = await this.usersRepository.findOne({
+      where: { id },
+      relations: { accounts: true, loans: true },
+    });
+    if (!user) throw new NotFoundException(`User #${id} not found`);
+    if (user.accounts.length > 0 || user.loans.length > 0) {
+      throw new ConflictException(
+        `User #${id} has ${user.accounts.length} account(s) and ${user.loans.length} loan(s). Deactivate the user instead (PATCH isActive=false).`,
+      );
+    }
+    await this.usersRepository.delete(id);
   }
 }

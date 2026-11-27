@@ -8,6 +8,7 @@ import {
 } from 'typeorm';
 import type { Account } from '../accounts/account.entity';
 import { Role } from '../common/enums';
+import type { Loan } from '../loans/loan.entity';
 
 @Entity('users')
 export class User {
@@ -36,6 +37,10 @@ export class User {
   /** One user owns many bank accounts */
   @OneToMany('Account', (account: Account) => account.owner)
   accounts: Account[];
+
+  /** One user can apply for many loans */
+  @OneToMany('Loan', (loan: Loan) => loan.applicant)
+  loans: Loan[];
 
   @CreateDateColumn({ name: 'created_at' })
   createdAt: Date;
