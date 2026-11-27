@@ -2,9 +2,11 @@ import {
   Column,
   CreateDateColumn,
   Entity,
+  OneToMany,
   PrimaryGeneratedColumn,
   UpdateDateColumn,
 } from 'typeorm';
+import type { Account } from '../accounts/account.entity';
 import { Role } from '../common/enums';
 
 @Entity('users')
@@ -30,6 +32,10 @@ export class User {
 
   @Column({ name: 'is_active', default: true })
   isActive: boolean;
+
+  /** One user owns many bank accounts */
+  @OneToMany('Account', (account: Account) => account.owner)
+  accounts: Account[];
 
   @CreateDateColumn({ name: 'created_at' })
   createdAt: Date;
