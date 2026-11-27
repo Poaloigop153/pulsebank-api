@@ -20,7 +20,10 @@ import { UsersModule } from './users/users.module';
     ConfigModule.forRoot({ isGlobal: true }),
     TypeOrmModule.forRootAsync({ inject: [ConfigService], useFactory: databaseConfig }),
     // Basic rate limiting: 100 requests per minute per IP (login has a stricter limit)
-    ThrottlerModule.forRoot([{ ttl: 60_000, limit: 100 }]),
+    ThrottlerModule.forRoot({
+      throttlers: [{ ttl: 60_000, limit: 100 }],
+      errorMessage: 'Too many requests, please wait a minute and try again',
+    }),
     UsersModule,
     AuthModule,
     AccountsModule,
