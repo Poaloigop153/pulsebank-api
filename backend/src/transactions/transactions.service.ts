@@ -1,5 +1,6 @@
 import {
   BadRequestException,
+  ConflictException,
   ForbiddenException,
   Injectable,
   NotFoundException,
@@ -14,6 +15,7 @@ import { AccountStatus, TransactionStatus, TransactionType } from '../common/enu
 import { AuthUser, isStaff } from '../common/interfaces/auth-user.interface';
 import { generateReferenceNo } from '../common/utils/generators';
 import { addMoney, subtractMoney } from '../common/utils/money';
+import { FraudDetectionService, FraudEvaluation } from '../fraud/fraud-detection.service';
 import {
   AccountHistoryQueryDto,
   DepositDto,
@@ -33,6 +35,7 @@ export class TransactionsService {
     @InjectDataSource()
     private readonly dataSource: DataSource,
     private readonly accountsService: AccountsService,
+    private readonly fraudDetection: FraudDetectionService,
   ) {}
 
   // ---------------------------------------------------------------------------
@@ -65,15 +68,24 @@ export class TransactionsService {
       this.assertActive(account, 'Account');
       this.assertSufficientFunds(account, dto.amount);
 
-      await this.debit(manager, account, dto.amount);
-      return this.record(manager, {
+      const base = {
         type: TransactionType.WITHDRAWAL,
         amount: dto.amount,
         sourceAccountId: account.id,
         description: dto.description ?? 'Cash withdrawal',
         initiatedById: user.id,
-        status: TransactionStatus.COMPLETED,
+      };
+
+      // Fraud screening BEFORE any money moves
+      const verdict = await this.fraudDetection.evaluate(manager, {
+        type: TransactionType.WITHDRAWAL,
+        amount: dto.amount,
+        source: account,
       });
+      if (verdict.flagged) return this.hold(manager, base, verdict);
+
+      await this.debit(manager, account, dto.amount);
+      return this.record(manager, { ...base, status: TransactionStatus.COMPLETED });
     });
     return this.findOne(saved.id, user);
   }
@@ -98,19 +110,81 @@ export class TransactionsService {
       this.assertActive(destination, 'Destination account');
       this.assertSufficientFunds(source, dto.amount);
 
-      await this.debit(manager, source, dto.amount);
-      await this.credit(manager, destination, dto.amount);
-      return this.record(manager, {
+      const base = {
         type: TransactionType.TRANSFER,
         amount: dto.amount,
         sourceAccountId: source.id,
         destinationAccountId: destination.id,
         description: dto.description ?? `Transfer to ${destination.accountNumber}`,
         initiatedById: user.id,
-        status: TransactionStatus.COMPLETED,
+      };
+
+      // Fraud screening BEFORE any money moves
+      const verdict = await this.fraudDetection.evaluate(manager, {
+        type: TransactionType.TRANSFER,
+        amount: dto.amount,
+        source,
+        destination,
       });
+      if (verdict.flagged) return this.hold(manager, base, verdict);
+
+      await this.debit(manager, source, dto.amount);
+      await this.credit(manager, destination, dto.amount);
+      return this.record(manager, { ...base, status: TransactionStatus.COMPLETED });
     });
     return this.findOne(saved.id, user);
+  }
+
+  /**
+   * Called when a fraud officer reviews a held transaction (inside their DB transaction).
+   *  - approve = true  -> re-validate and execute the transfer/withdrawal now
+   *  - approve = false -> block it (FAILED) and freeze the source account
+   * Returns the final status of the transaction.
+   */
+  async resolveHeld(manager: EntityManager, transactionId: number, approve: boolean): Promise<TransactionStatus> {
+    const tx = await manager.findOne(Transaction, {
+      where: { id: transactionId },
+      lock: { mode: 'pessimistic_write' },
+    });
+    if (!tx) throw new NotFoundException(`Transaction #${transactionId} not found`);
+    if (tx.status !== TransactionStatus.ON_HOLD) {
+      throw new ConflictException(`Transaction ${tx.referenceNo} is not on hold (status: ${tx.status})`);
+    }
+
+    const [source, destination] = await this.lockPair(manager, tx.sourceAccountId, tx.destinationAccountId);
+
+    if (!approve) {
+      if (source) {
+        await manager.update(Account, source.id, {
+          status: AccountStatus.FROZEN,
+          statusReason: `Frozen after confirmed fraud on ${tx.referenceNo}`,
+        });
+      }
+      await manager.update(Transaction, tx.id, {
+        status: TransactionStatus.FAILED,
+        remarks: 'Blocked: confirmed as fraud by fraud officer',
+      });
+      return TransactionStatus.FAILED;
+    }
+
+    // Approved: balances may have changed while the transaction was on hold, so re-check
+    const problem =
+      (source && source.status !== AccountStatus.ACTIVE && `Source account is ${source.status}`) ||
+      (destination && destination.status !== AccountStatus.ACTIVE && `Destination account is ${destination.status}`) ||
+      (source && source.balance < tx.amount && 'Insufficient funds at the time of release') ||
+      null;
+    if (problem) {
+      await manager.update(Transaction, tx.id, { status: TransactionStatus.FAILED, remarks: problem });
+      return TransactionStatus.FAILED;
+    }
+
+    if (source) await this.debit(manager, source, tx.amount);
+    if (destination) await this.credit(manager, destination, tx.amount);
+    await manager.update(Transaction, tx.id, {
+      status: TransactionStatus.COMPLETED,
+      remarks: 'Released after fraud review',
+    });
+    return TransactionStatus.COMPLETED;
   }
 
   /** Staff: undo a completed transaction by moving the money back. */
@@ -233,7 +307,9 @@ export class TransactionsService {
       .leftJoin('tx.destinationAccount', 'dst')
       .addSelect(['dst.id', 'dst.accountNumber'])
       .leftJoin('tx.initiatedBy', 'initiator')
-      .addSelect(['initiator.id', 'initiator.fullName', 'initiator.role']);
+      .addSelect(['initiator.id', 'initiator.fullName', 'initiator.role'])
+      .leftJoin('tx.fraudAlert', 'alert')
+      .addSelect(['alert.id', 'alert.ruleCode', 'alert.riskScore', 'alert.reason', 'alert.status']);
   }
 
   private async assertCanView(tx: Transaction, user: AuthUser): Promise<void> {
@@ -286,6 +362,17 @@ export class TransactionsService {
   protected async debit(manager: EntityManager, account: Account, amount: number): Promise<void> {
     account.balance = subtractMoney(account.balance, amount);
     await manager.update(Account, account.id, { balance: account.balance });
+  }
+
+  /** Save the transaction as ON_HOLD (no money moves) and open a fraud alert for it. */
+  private async hold(manager: EntityManager, data: Partial<Transaction>, verdict: FraudEvaluation): Promise<Transaction> {
+    const tx = await this.record(manager, {
+      ...data,
+      status: TransactionStatus.ON_HOLD,
+      remarks: 'On hold pending fraud review',
+    });
+    await this.fraudDetection.createAlert(manager, tx.id, verdict);
+    return tx;
   }
 
   protected record(manager: EntityManager, data: Partial<Transaction>): Promise<Transaction> {

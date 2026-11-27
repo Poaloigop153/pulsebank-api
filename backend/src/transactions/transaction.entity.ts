@@ -5,12 +5,15 @@ import {
   Index,
   JoinColumn,
   ManyToOne,
+  OneToOne,
   PrimaryGeneratedColumn,
+  type Relation,
   UpdateDateColumn,
 } from 'typeorm';
 import { Account } from '../accounts/account.entity';
 import { TransactionStatus, TransactionType } from '../common/enums';
 import { decimalTransformer } from '../common/utils/money';
+import type { FraudAlert } from '../fraud/fraud-alert.entity';
 import { User } from '../users/user.entity';
 
 /**
@@ -68,6 +71,10 @@ export class Transaction {
   @ManyToOne(() => User, { nullable: false, onDelete: 'RESTRICT' })
   @JoinColumn({ name: 'initiated_by_id' })
   initiatedBy: User;
+
+  /** Present only when the fraud engine flagged this transaction */
+  @OneToOne('FraudAlert', (alert: FraudAlert) => alert.transaction)
+  fraudAlert?: Relation<FraudAlert> | null;
 
   @CreateDateColumn({ name: 'created_at' })
   createdAt: Date;

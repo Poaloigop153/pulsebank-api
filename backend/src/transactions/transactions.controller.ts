@@ -9,10 +9,12 @@ import {
   Patch,
   Post,
   Query,
+  Res,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
+import type { Response } from 'express';
 import { CurrentUser, Roles } from '../common/decorators';
-import { Role } from '../common/enums';
+import { Role, TransactionStatus } from '../common/enums';
 import type { AuthUser } from '../common/interfaces/auth-user.interface';
 import {
   AccountHistoryQueryDto,
@@ -23,6 +25,7 @@ import {
   UpdateTransactionDto,
   WithdrawDto,
 } from './dto/transaction.dto';
+import { Transaction } from './transaction.entity';
 import { TransactionsService } from './transactions.service';
 
 @ApiTags('Transactions')
@@ -37,16 +40,35 @@ export class TransactionsController {
     return this.transactionsService.deposit(dto, user);
   }
 
-  /** Withdraw money from an account */
+  /**
+   * Withdraw money from an account.
+   * 201 = completed; 202 = accepted but ON HOLD for fraud review.
+   */
   @Post('withdraw')
-  withdraw(@Body() dto: WithdrawDto, @CurrentUser() user: AuthUser) {
-    return this.transactionsService.withdraw(dto, user);
+  async withdraw(
+    @Body() dto: WithdrawDto,
+    @CurrentUser() user: AuthUser,
+    @Res({ passthrough: true }) res: Response,
+  ) {
+    return this.withHoldStatus(await this.transactionsService.withdraw(dto, user), res);
   }
 
-  /** Transfer money to another account by account number */
+  /**
+   * Transfer money to another account by account number.
+   * 201 = completed; 202 = accepted but ON HOLD for fraud review.
+   */
   @Post('transfer')
-  transfer(@Body() dto: TransferDto, @CurrentUser() user: AuthUser) {
-    return this.transactionsService.transfer(dto, user);
+  async transfer(
+    @Body() dto: TransferDto,
+    @CurrentUser() user: AuthUser,
+    @Res({ passthrough: true }) res: Response,
+  ) {
+    return this.withHoldStatus(await this.transactionsService.transfer(dto, user), res);
+  }
+
+  private withHoldStatus(tx: Transaction, res: Response) {
+    if (tx.status === TransactionStatus.ON_HOLD) res.status(HttpStatus.ACCEPTED);
+    return tx;
   }
 
   /** List transactions with filters (customers see only their own) */

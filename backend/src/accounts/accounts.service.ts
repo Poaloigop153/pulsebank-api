@@ -9,9 +9,10 @@ import {
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository, SelectQueryBuilder } from 'typeorm';
 import { paginate } from '../common/dto/pagination-query.dto';
-import { AccountStatus, Role } from '../common/enums';
+import { AccountStatus, Role, TransactionStatus } from '../common/enums';
 import { AuthUser, isStaff } from '../common/interfaces/auth-user.interface';
 import { generateAccountNumber } from '../common/utils/generators';
+import { Transaction } from '../transactions/transaction.entity';
 import { UsersService } from '../users/users.service';
 import { Account } from './account.entity';
 import {
@@ -28,6 +29,8 @@ export class AccountsService {
   constructor(
     @InjectRepository(Account)
     private readonly accountsRepository: Repository<Account>,
+    @InjectRepository(Transaction)
+    private readonly transactionsRepository: Repository<Transaction>,
     private readonly usersService: UsersService,
   ) {}
 
@@ -142,6 +145,15 @@ export class AccountsService {
       throw new UnprocessableEntityException(
         `Account still has a balance of ${account.balance.toFixed(2)} ${account.currency}. Withdraw or transfer it first.`,
       );
+    }
+    const onHold = await this.transactionsRepository.count({
+      where: [
+        { sourceAccountId: id, status: TransactionStatus.ON_HOLD },
+        { destinationAccountId: id, status: TransactionStatus.ON_HOLD },
+      ],
+    });
+    if (onHold > 0) {
+      throw new UnprocessableEntityException('Account has transactions on hold pending fraud review');
     }
     await this.accountsRepository.update(id, {
       status: AccountStatus.CLOSED,

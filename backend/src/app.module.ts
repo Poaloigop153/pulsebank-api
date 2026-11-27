@@ -10,6 +10,7 @@ import { AllExceptionsFilter } from './common/filters/all-exceptions.filter';
 import { JwtAuthGuard } from './common/guards/jwt-auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
 import { databaseConfig } from './database/database.config';
+import { FraudAlertsModule } from './fraud/fraud-alerts.module';
 import { TransactionsModule } from './transactions/transactions.module';
 import { UsersModule } from './users/users.module';
 
@@ -23,6 +24,7 @@ import { UsersModule } from './users/users.module';
     AuthModule,
     AccountsModule,
     TransactionsModule,
+    FraudAlertsModule,
   ],
   controllers: [AppController],
   providers: [
