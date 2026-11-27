@@ -1,10 +1,12 @@
 import { Controller, Get } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
+import { Public } from './common/decorators';
 
 @ApiTags('Health')
+@Public()
 @Controller()
 export class AppController {
-  /** GET /api - public health check */
+  /** Public health check */
   @Get()
   health() {
     return {
